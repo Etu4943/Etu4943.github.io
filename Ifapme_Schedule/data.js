@@ -51,7 +51,6 @@ const DATA = {
     {"date": "2026-12-08", "matiere": "AIA", "examen": false},
     {"date": "2026-12-09", "matiere": "DAP", "examen": false},
     {"date": "2026-12-14", "matiere": "LAA", "examen": false},
-    {"date": "2026-12-16", "matiere": "COM", "examen": false},
     {"date": "2027-01-04", "matiere": "LAA", "examen": false},
     {"date": "2027-01-05", "matiere": "AT3", "examen": false},
     {"date": "2027-01-06", "matiere": "DAP", "examen": false},
